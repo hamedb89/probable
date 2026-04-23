@@ -52,17 +52,68 @@ But execution semantics are fragmented.
 
 ---
 
-## The idea
+## How is this different from LangChain / OpenAI / Temporal?
 
-A small portable spec layer that defines:
+Good question.
 
-- what AI systems can do  
-- when they can do it  
-- how failures are handled  
-- when humans intervene  
-- what outputs are valid  
+Probable is NOT trying to replace existing tools.
 
-Then compile/adapt this into existing runtimes.
+### OpenAI / Anthropic
+
+They provide:
+
+- models  
+- inference  
+- tool calling  
+- APIs  
+
+They are compute/model layers.
+
+---
+
+### LangChain / LangGraph
+
+They help you build:
+
+- agent workflows  
+- orchestration logic  
+- chains  
+- memory  
+- tool integrations  
+
+They are orchestration layers.
+
+---
+
+### Temporal
+
+Temporal helps teams run:
+
+- durable workflows  
+- retries  
+- persistence  
+- long-running execution  
+
+It is execution infrastructure.
+
+---
+
+## Probable
+
+Probable would sit above all of them.
+
+It tries to define execution semantics that are currently scattered:
+
+- permissions  
+- uncertainty thresholds  
+- validation rules  
+- repair behavior  
+- human approvals  
+- auditability  
+
+Define once.
+
+Run anywhere.
 
 ---
 
